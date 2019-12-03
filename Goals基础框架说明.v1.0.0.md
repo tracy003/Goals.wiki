@@ -66,11 +66,8 @@ Goals的核心包是goals.page.js，它实现了这套写法，Goals的每个包
 >> 版本号
 
 >>> goals.doc.js【充当JSDOC的角色】
-
 >>> goals.page.js【核心包】
-
 >>> goals.chaotic.js【简单的混淆加密包】
-
 >>> goals.request.js【发送http请求的包】
 
 >>> goals.xml.js【解析xml的包】
