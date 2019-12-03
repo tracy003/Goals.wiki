@@ -1,4 +1,5 @@
-[toc]
+[TOC]
+
 # Goals
 所有api均以内置入Goals
 
