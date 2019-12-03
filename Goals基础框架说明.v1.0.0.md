@@ -62,27 +62,21 @@ Goals的核心包是goals.page.js，它实现了这套写法，Goals的每个包
 
 ## Goals目录
 
-> goals
->> 版本号
-
->>> goals.doc.js【充当JSDOC的角色】
->>> goals.page.js【核心包】
->>> goals.chaotic.js【简单的混淆加密包】
->>> goals.request.js【发送http请求的包】
-
->>> goals.xml.js【解析xml的包】
-
->>> goals.security.js【结合FastServer-Token使用的核心包，它会自动使用AES加密传输，解密响应密文，对请求参数签名等】
-
->>> goals.compatibility.js【兼容包，可兼任IE10】
-
->>> goals.cookie.js【操作cookie的包】
-
->>> goals.session.js【操作sessionStorage的包】
-
->>> goals.storage.js【操作localStorage的包】
-
->>> goals.utils.js【包含许多常用的js方法】
+```
+|—— goals
+|——|—— 版本号
+|——|——|—— goals.doc.js【充当JSDOC的角色】
+|——|——|—— goals.page.js【核心包】
+|——|——|—— goals.chaotic.js【简单的混淆加密包】
+|——|——|—— goals.request.js【发送http请求的包】
+|——|——|—— goals.xml.js【解析xml的包】
+|——|——|—— goals.security.js【结合FastServer-Token使用的核心包，它会自动使用AES加密传输，解密响应密文，对请求参数签名等】
+|——|——|—— goals.compatibility.js【兼容包，可兼任IE10】
+|——|——|—— goals.cookie.js【操作cookie的包】
+|——|——|—— goals.session.js【操作sessionStorage的包】
+|——|——|—— goals.storage.js【操作localStorage的包】
+|——|——|—— goals.utils.js【包含许多常用的js方法】
+```
 
 ### GoalsDoc
 
